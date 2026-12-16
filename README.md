@@ -1,6 +1,6 @@
 # BP Glossary
 
-A mobile-first, installable reference for blackpill and looksmaxxing terminology. This edition contains 511 distinct entries. Community sources document usage. Research and clinical references provide context. Favorites are stored on the current browser/device. The glossary works offline once its first online visit finishes caching. External source pages require internet access.
+A mobile-first, installable reference for blackpill and looksmaxxing terminology. This edition contains 535 distinct entries. 80 entries include a short **Forum preference** beneath the definition. These notes describe preferences from the linked discussions, which sometimes disagree. Community sources document usage. Research and clinical references provide context. Favorites are stored on the current browser/device. The glossary works offline once its first online visit finishes caching. External source pages require internet access.
 
 ## Edit or expand the glossary
 
@@ -12,6 +12,16 @@ A mobile-first, installable reference for blackpill and looksmaxxing terminology
 
 - Give each entry a unique, stable lowercase `id`. Keep existing IDs stable so favorite and shared links continue working.
 - Set the term, category, type and original definition. Put abbreviations and spelling variants in `aliases`. Add `context` when the term makes a scientific or clinical claim or when the meaning depends on community practices.
+- For an optional **Forum preference**, add a `preference` object alongside the definition. Give it a short `text` and a `sources` list of verified community source keys. For example, the facial width-to-height ratio entry uses the following field.
+
+  ```json
+  "preference": {
+    "text": "About 2:1 using the bottom of the brows and the top of the upper lip.",
+    "sources": ["fwhr"]
+  }
+  ```
+
+  Keep any measurement landmarks clear. Attribute differing ranges to the relevant guides. Leave this field out if the sources do not specify a preference. A source can appear in both lists and will be displayed once.
 - Cite at least one existing source key or add a new source record with its title, source type, verified HTTPS URL and verification date. Use the direct page, a relevant PDF page, or a reliable archival copy. Forum and wiki citations establish usage. Verify empirical claims against the underlying study or an appropriate expert source.
 - Expand in reviewed batches. Start with candidate headings in the Incel Wiki glossary and Looksmax.org threads, then check every candidate in context, combine variants, write a fresh paraphrase and reject entries that would reproduce harassment or unsafe advice. Keep distinct anatomy and research terms only when they help interpret the topic. Check links and search results before merging a batch.
 - For changes to the app itself, such as the HTML, styles, JavaScript or icons, increment `VERSION` in `sw.js` and update the asset list if files are added. An updated app shell activates after the last open instance of the older version closes.

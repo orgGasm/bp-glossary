@@ -36,6 +36,16 @@
           "kind": {"enum": ["Community claim", "Community slang", "Anatomical term", "Clinical term", "Research concept"]},
           "definition": {"type": "string", "minLength": 1},
           "context": {"type": "string", "minLength": 1},
+          "preference": {
+            "type": "object",
+            "description": "A cited community preference, separate from the definition.",
+            "required": ["text", "sources"],
+            "additionalProperties": false,
+            "properties": {
+              "text": {"type": "string", "minLength": 1},
+              "sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+            }
+          },
           "sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
         }
       }

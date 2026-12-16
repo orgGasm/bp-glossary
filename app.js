@@ -2,10 +2,15 @@
 
 const get = id => document.getElementById(id);
 const normalize = text => text.toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '')
-  .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  .replace(/(\d+\.\d+)|[^\p{L}\p{N}]/gu, (_, decimal) => decimal || ' ')
+  .replace(/\s+/g, ' ').trim();
 const storageKey = 'bp-glossary.favorites.v1';
 const pageSize = 48;
 const dialog = get('detail');
+const preference = make('div', '', 'context');
+preference.hidden = true;
+preference.append(make('h3', 'Forum preference'), make('p'));
+get('definition').after(preference);
 let catalog;
 let index = [];
 let category = '';
@@ -141,12 +146,16 @@ function syncDetail() {
   get('aliases').textContent = entry.aliases.length ? 'Also called ' + entry.aliases.join(', ') : '';
   get('aliases').hidden = !entry.aliases.length;
   get('definition').textContent = entry.definition;
+  preference.hidden = !entry.preference;
+  preference.lastElementChild.textContent = entry.preference?.text || '';
   get('context').textContent = entry.context || '';
   get('context-block').hidden = !entry.context;
   favoriteState(get('save'), entry, false);
-  const sources = entry.sources.map(id => catalog.sources[id]).filter(Boolean);
-  get('community-note').hidden = !sources.some(source => source.type === 'Community usage');
-  get('sources').replaceChildren(...sources.map(source => {
+  const preferenceIds = entry.preference?.sources || [];
+  const ids = [...new Set([...preferenceIds, ...entry.sources])].filter(id => catalog.sources[id]);
+  get('community-note').hidden = !ids.some(id => catalog.sources[id].type === 'Community usage');
+  get('sources').replaceChildren(...ids.map(id => {
+    const source = catalog.sources[id];
     const item = make('li');
     const url = new URL(source.url);
     if (url.protocol !== 'https:') return item;
@@ -154,7 +163,10 @@ function syncDetail() {
     link.href = url.href;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    item.append(link, make('span', source.type, 'source-type'));
+    const label = preferenceIds.includes(id)
+      ? (entry.sources.includes(id) ? 'Definition and forum preference' : 'Forum preference')
+      : source.type;
+    item.append(link, make('span', label, 'source-type'));
     return item;
   }));
   if (!dialog.open) dialog.showModal();
@@ -201,7 +213,7 @@ async function start() {
     catalog.entries.sort((a, b) => normalize(a.term).localeCompare(normalize(b.term), 'en'));
     index = catalog.entries.map(entry => {
       const names = [entry.term, ...entry.aliases].map(normalize);
-      return { entry, names, search: normalize([...names, entry.definition].join(' ')) };
+      return { entry, names, search: normalize([...names, entry.definition, entry.preference?.text].join(' ')) };
     });
     const categories = [...new Set(catalog.entries.map(entry => entry.category))].sort();
     for (const name of ['', ...categories]) {

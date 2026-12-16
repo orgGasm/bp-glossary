@@ -1,7 +1,7 @@
 'use strict';
 
 // Bump VERSION for changes to the app shell. Glossary edits refresh independently.
-const VERSION = '3';
+const VERSION = '4';
 const prefix = 'bp-glossary-' + self.registration.scope + '-';
 const cacheName = prefix + VERSION;
 const assets = [
@@ -23,7 +23,11 @@ function validGlossary(data) {
         ids.has(entry.id) || !Array.isArray(entry.aliases) || !entry.aliases.every(text) ||
         !Array.isArray(entry.sources) || !entry.sources.length) return false;
     ids.add(entry.id);
-    for (const key of entry.sources) {
+    const note = entry.preference;
+    if (note !== undefined && (!text(note?.text) || !Array.isArray(note.sources) ||
+        !note.sources.length || !note.sources.every(key => text(key) &&
+          data.sources[key]?.type === 'Community usage'))) return false;
+    for (const key of [...entry.sources, ...(note?.sources || [])]) {
       const source = data.sources[key];
       if (!text(source?.title) || !text(source.type) || !text(source.url)) return false;
       try {

@@ -196,7 +196,7 @@
     "b91": {
       "title": "Incel Wiki · It's over",
       "type": "Community usage",
-      "url": "https://incels.wiki/w/It%27s_over ; rewritten summary of https://incels.wiki/w/It's_over",
+      "url": "https://incels.wiki/w/It%27s_over",
       "checkedOn": "2026-12-16"
     },
     "b28": {
@@ -280,7 +280,7 @@
     "b515": {
       "title": "Incel Wiki · Frame (PUA)",
       "type": "Community usage",
-      "url": "https://incels.wiki/w/Frame_%28PUA%29 ; rewritten summary of https://incels.wiki/w/Frame_(PUA)",
+      "url": "https://incels.wiki/w/Frame_%28PUA%29",
       "checkedOn": "2026-12-16"
     },
     "b516": {
@@ -472,7 +472,7 @@
     "b50": {
       "title": "Incel Wiki · Bateman's principle",
       "type": "Community usage",
-      "url": "https://incels.wiki/w/Bateman%27s_principle ; rewritten summary of https://incels.wiki/w/Bateman's_principle",
+      "url": "https://incels.wiki/w/Bateman%27s_principle",
       "checkedOn": "2026-12-16"
     },
     "b597": {
@@ -508,13 +508,13 @@
     "b614": {
       "title": "Incel Wiki · Rejection (dating)",
       "type": "Community usage",
-      "url": "https://incels.wiki/w/Rejection_%28dating%29 ; rewritten summary of https://incels.wiki/w/Rejection_(dating)",
+      "url": "https://incels.wiki/w/Rejection_%28dating%29",
       "checkedOn": "2026-12-16"
     },
     "b615": {
       "title": "Incel Wiki · Ghosting (dating)",
       "type": "Community usage",
-      "url": "https://incels.wiki/w/Ghosting_%28dating%29 ; rewritten summary of https://incels.wiki/w/Ghosting_(dating)",
+      "url": "https://incels.wiki/w/Ghosting_%28dating%29",
       "checkedOn": "2026-12-16"
     },
     "b616": {
@@ -562,7 +562,7 @@
     "b49": {
       "title": "Incel Wiki · Briffault's law",
       "type": "Community usage",
-      "url": "https://incels.wiki/w/Briffault%27s_law ; rewritten summary of https://incels.wiki/w/Briffault's_law",
+      "url": "https://incels.wiki/w/Briffault%27s_law",
       "checkedOn": "2026-12-16"
     },
     "b651": {
@@ -702,9 +702,170 @@
       "type": "Clinical reference",
       "url": "https://www.aad.org/member/clinical-quality/clinical-care/emerging-diseases/viral-trends/bonesmashing",
       "checkedOn": "2026-12-16"
+    },
+    "fwhr": {
+      "title": "Looksmax.org · Measuring fWHR and preferred values",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/how-to-measure-fwhr-and-what-its-ideal.1306210/",
+      "checkedOn": "2026-12-16"
+    },
+    "fwhrWiki": {
+      "title": "Incel Wiki · Facial width-to-height ratio",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/FWHR",
+      "checkedOn": "2026-12-16"
+    },
+    "proportions": {
+      "title": "Looksmax.org · Facial harmony ratios for men",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/facial-harmony-ratios-guide.1742795/",
+      "checkedOn": "2026-12-16"
+    },
+    "midfaceWiki": {
+      "title": "Incel Wiki · Midface ratio",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Midface_ratio",
+      "checkedOn": "2026-12-16"
+    },
+    "eyesGuide": {
+      "title": "Looksmax.org · Eye area ratios and features",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/ideal-eye-area-ratios-assesments.2214666/",
+      "checkedOn": "2026-12-16"
+    },
+    "hunterWiki": {
+      "title": "Incel Wiki · Hunter eyes",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Hunter_eyes",
+      "checkedOn": "2026-12-16"
+    },
+    "tiltWiki": {
+      "title": "Incel Wiki · Canthal tilt",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Canthal_tilt",
+      "checkedOn": "2026-12-16"
+    },
+    "analysisGuide": {
+      "title": "Looksmax.org · Facial analysis guide",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/definitive-facial-analysis-guide-extremely-high-effort-trust.2159444/",
+      "checkedOn": "2026-12-16"
+    },
+    "norwoodGuide": {
+      "title": "Looksmax.org · Hairlines and the Norwood scale",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/guide-to-norwood-scale-with-some-commentary.103420/",
+      "checkedOn": "2026-12-16"
+    },
+    "bodyGuide": {
+      "title": "Looksmax.org · Body structure and proportions",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/structure-of-the-body-and-ratios.1907152/",
+      "checkedOn": "2026-12-16"
+    },
+    "frameWiki": {
+      "title": "Incel Wiki · Frame",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Frame",
+      "checkedOn": "2026-12-16"
+    },
+    "ratios": {
+      "title": "Looksmax.org · Facial measurements and landmarks",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/official-the-ultimate-facial-harmony-ratios-guide-biggest-harmony-thread-ever-on-org.2441681/",
+      "checkedOn": "2026-12-16"
+    },
+    "torso": {
+      "title": "Looksmax.org · Upper body proportions",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/high-effort-and-iq-guide-on-how-to-achieve-the-perfect-upper-body.1477623/",
+      "checkedOn": "2026-12-16"
+    },
+    "smile": {
+      "title": "Looksmax.org · Ideal smile discussion",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/ideal-smile.826222/",
+      "checkedOn": "2026-12-16"
+    },
+    "rimWiki": {
+      "title": "Incel Wiki · Infraorbital rim",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Infraorbital_rim",
+      "checkedOn": "2026-12-16"
+    },
+    "orbital": {
+      "title": "Looksmax.org · Eye area guide",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/the-ultimate-eye-area-guide-botb.2305468/",
+      "checkedOn": "2026-12-16"
+    },
+    "smileGuide": {
+      "title": "Looksmax.org · What is an aesthetic smile?",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/what-is-an-aesthetic-smile.944323/",
+      "checkedOn": "2026-12-16"
+    },
+    "palateForum": {
+      "title": "Looksmax.org · What counts as a wide palate?",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/what-is-considered-a-wide-palate.1237500/",
+      "checkedOn": "2026-12-16"
     }
   },
   "entries": [
+    {
+      "id": "cel",
+      "term": "-cel",
+      "aliases": [
+        "cel"
+      ],
+      "definition": "A suffix naming a perceived cause of involuntary celibacy, a personal characteristic or a forum affiliation.",
+      "category": "Forum language",
+      "kind": "Community slang",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "id": "fuel",
+      "term": "-fuel",
+      "aliases": [
+        "fuel"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A suffix for something that strengthens an emotion, reaction or belief.",
+      "sources": [
+        "org",
+        "wiki"
+      ]
+    },
+    {
+      "id": "maxxing",
+      "term": "-maxxing",
+      "aliases": [
+        "maxxing",
+        "maxing"
+      ],
+      "category": "Looksmaxxing",
+      "kind": "Community slang",
+      "definition": "A suffix for trying to improve or optimize the thing named before it.",
+      "sources": [
+        "org",
+        "lex"
+      ]
+    },
+    {
+      "id": "pill",
+      "term": "-pill",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A suffix that frames a belief or interpretation as a revelation. The metaphor draws on The Matrix.",
+      "sources": [
+        "jaapl"
+      ]
+    },
     {
       "id": "ab",
       "term": "AB",
@@ -774,6 +935,28 @@
       "sources": [
         "wiki"
       ]
+    },
+    {
+      "id": "alar-width",
+      "term": "Alar width",
+      "aliases": [
+        "nose width",
+        "nasal width",
+        "alar base width"
+      ],
+      "definition": "The width of the nose between the outer edges of the two nostril wings.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "Estimates vary. One guide suggests about 20% of cheekbone width, another 24–26%.",
+        "sources": [
+          "analysisGuide",
+          "ratios"
+        ]
+      }
     },
     {
       "id": "all-or-nothing-theory",
@@ -905,7 +1088,13 @@
       "kind": "Anatomical term",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "Both jaws project forward, giving the middle and lower face depth in profile.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "apex-fallacy",
@@ -1181,7 +1370,13 @@
       "kind": "Anatomical term",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "A broad span between the shoulder bones relative to the hips, creating a V-shaped torso.",
+        "sources": [
+          "bodyGuide"
+        ]
+      }
     },
     {
       "id": "bideltoid-width",
@@ -1192,7 +1387,34 @@
       "kind": "Anatomical term",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "Wide outer shoulders relative to the waist. One guide lists shoulder widths from 1.6 to 2.2 times waist width.",
+        "sources": [
+          "torso"
+        ]
+      }
+    },
+    {
+      "id": "bigonial-width",
+      "term": "Bigonial width",
+      "aliases": [
+        "jaw width",
+        "bigonial breadth"
+      ],
+      "definition": "The straight-line distance between the left and right jaw angles, called the gonions.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "One guide gives 85–92% of cheekbone width. Another gives 88–100% for men.",
+        "sources": [
+          "ratios",
+          "proportions"
+        ]
+      }
     },
     {
       "id": "bimax",
@@ -1230,6 +1452,47 @@
       "sources": [
         "wiki"
       ]
+    },
+    {
+      "id": "bitemporal-width",
+      "term": "Bitemporal width",
+      "aliases": [
+        "temple width"
+      ],
+      "definition": "The horizontal span across the temples, measured at the widest part of the upper face.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "A little narrower than the cheekbones. The guide suggests 85–95% of cheekbone width.",
+        "sources": [
+          "ratios"
+        ]
+      }
+    },
+    {
+      "id": "bizygomatic-width",
+      "term": "Bizygomatic width",
+      "aliases": [
+        "cheekbone width",
+        "bizygomatic breadth"
+      ],
+      "definition": "The widest horizontal distance across the cheekbones. It provides the width measurement in fWHR.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "ratios",
+        "fwhrWiki"
+      ],
+      "preference": {
+        "text": "Broad cheekbones, usually wider than both the temples and the jaw corners.",
+        "sources": [
+          "ratios",
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "black-knight",
@@ -1389,7 +1652,13 @@
       "definition": "The bony prominence above the eyes.",
       "sources": [
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "For a masculine look, a prominent, continuous ridge that casts a shadow over deep-set eyes.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "bruxism",
@@ -1440,7 +1709,13 @@
       "kind": "Community slang",
       "sources": [
         "arc"
-      ]
+      ],
+      "preference": {
+        "text": "Eyes that sit farther back under the brow, as in the “hunter eyes” look.",
+        "sources": [
+          "hunterWiki"
+        ]
+      }
     },
     {
       "id": "bump",
@@ -1527,7 +1802,14 @@
       "sources": [
         "eye",
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "A higher outer corner. One guide for men favors 5–7° above horizontal. Incel Wiki also cites a milder proposal of 1–2° for men.",
+        "sources": [
+          "proportions",
+          "tiltWiki"
+        ]
+      }
     },
     {
       "id": "canthopexy",
@@ -1602,19 +1884,6 @@
       ]
     },
     {
-      "id": "cel",
-      "term": "-cel",
-      "aliases": [
-        "cel"
-      ],
-      "definition": "A suffix naming a perceived cause of involuntary celibacy, a personal characteristic or a forum affiliation.",
-      "category": "Forum language",
-      "kind": "Community slang",
-      "sources": [
-        "wiki"
-      ]
-    },
-    {
       "id": "cephalometric-radiograph",
       "term": "Cephalometric radiograph",
       "aliases": [
@@ -1681,6 +1950,29 @@
       ]
     },
     {
+      "id": "cheekbone-height",
+      "term": "Cheekbone height",
+      "aliases": [
+        "cheekbone setness",
+        "high-set cheekbones",
+        "high cheekbones"
+      ],
+      "definition": "How high the most prominent part of the cheek sits between the mouth and the eyes.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios",
+        "analysisGuide"
+      ],
+      "preference": {
+        "text": "The most prominent point sits close to eye level, with a visible hollow beneath it.",
+        "sources": [
+          "analysisGuide",
+          "ratios"
+        ]
+      }
+    },
+    {
       "id": "cheerleader-effect",
       "term": "Cheerleader effect",
       "aliases": [],
@@ -1690,6 +1982,45 @@
       "sources": [
         "b408"
       ]
+    },
+    {
+      "id": "chest-to-waist-width-ratio",
+      "term": "Chest-to-waist width ratio",
+      "aliases": [
+        "chest waist ratio"
+      ],
+      "definition": "Chest width just below the armpits divided by the width of the narrowest part of the waist, viewed from the front.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "torso"
+      ],
+      "preference": {
+        "text": "A chest wider than the waist. The guide combines preferences of roughly 1.3–1.6 times waist width.",
+        "sources": [
+          "torso"
+        ]
+      }
+    },
+    {
+      "id": "chin",
+      "term": "Chin",
+      "aliases": [
+        "chin shape"
+      ],
+      "definition": "The prominence at the front of the lower jaw, below the lower lip. Its outline is described by width, shape and forward projection.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "analysisGuide",
+        "chin"
+      ],
+      "preference": {
+        "text": "For a masculine look, a broad, square chin with little taper and clear forward projection.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "chin-shield",
@@ -1714,6 +2045,27 @@
       "sources": [
         "jaw"
       ]
+    },
+    {
+      "id": "chin-to-philtrum-ratio",
+      "term": "Chin-to-philtrum ratio",
+      "aliases": [
+        "chin philtrum ratio",
+        "C/P ratio"
+      ],
+      "definition": "Chin height divided by the distance from the nose base to the upper lip. Some guides use the line where the lips meet as the dividing point.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios",
+        "analysisGuide"
+      ],
+      "preference": {
+        "text": "A chin about 2–2.5 times the height of the philtrum in the men’s guide.",
+        "sources": [
+          "proportions"
+        ]
+      }
     },
     {
       "id": "class-i-malocclusion",
@@ -1818,7 +2170,14 @@
       "kind": "Community slang",
       "sources": [
         "arc"
-      ]
+      ],
+      "preference": {
+        "text": "An eye-to-lip distance roughly equal to the distance between the pupils.",
+        "sources": [
+          "midfaceWiki",
+          "proportions"
+        ]
+      }
     },
     {
       "id": "cone-beam-ct",
@@ -2009,7 +2368,13 @@
       "kind": "Anatomical term",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "Eyes set far enough behind the brow ridge for it to cast a visible shadow over them.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "dental-arch",
@@ -2020,7 +2385,13 @@
       "kind": "Clinical term",
       "sources": [
         "ortho"
-      ]
+      ],
+      "preference": {
+        "text": "A broad upper arch. One poster favors a smile that shows about ten teeth.",
+        "sources": [
+          "smileGuide"
+        ]
+      }
     },
     {
       "id": "deppression",
@@ -2229,6 +2600,28 @@
       ]
     },
     {
+      "id": "eye-aspect-ratio",
+      "term": "Eye aspect ratio",
+      "aliases": [
+        "EAR",
+        "eye width to height ratio",
+        "eye WHR"
+      ],
+      "definition": "In forum usage, the width of one eye opening from corner to corner divided by its height between the lids.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "eyesGuide",
+        "ratios"
+      ],
+      "preference": {
+        "text": "An opening roughly three times as wide as it is tall. One guide gives 2.9–3.5.",
+        "sources": [
+          "eyesGuide"
+        ]
+      }
+    },
+    {
       "id": "eye-bags",
       "term": "Eye bags",
       "aliases": [
@@ -2239,7 +2632,77 @@
       "kind": "Anatomical term",
       "sources": [
         "eye"
-      ]
+      ],
+      "preference": {
+        "text": "A smooth transition from the lower lid to the cheek, with little visible puffiness.",
+        "sources": [
+          "eyesGuide",
+          "orbital"
+        ]
+      }
+    },
+    {
+      "id": "eye-separation-ratio",
+      "term": "Eye separation ratio",
+      "aliases": [
+        "ESR",
+        "eye separation"
+      ],
+      "definition": "The distance between the pupil centers divided by the width across the cheekbones, expressed as a percentage.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "eyesGuide",
+        "analysisGuide"
+      ],
+      "preference": {
+        "text": "About 45–47%. The eye-area guide gives an upper end of 47.25%.",
+        "sources": [
+          "analysisGuide",
+          "eyesGuide"
+        ]
+      }
+    },
+    {
+      "id": "eyebrow-setness",
+      "term": "Eyebrow setness",
+      "aliases": [
+        "brow height",
+        "eyebrow height",
+        "low-set brows"
+      ],
+      "definition": "How high the eyebrows sit above the eyes. Forum guides compare the brow-to-pupil distance with the height of the eye opening.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "eyesGuide",
+        "ratios"
+      ],
+      "preference": {
+        "text": "Low brows that sit close to the eyes without drooping over them.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
+    },
+    {
+      "id": "eyebrow-tilt",
+      "term": "Eyebrow tilt",
+      "aliases": [
+        "brow tilt"
+      ],
+      "definition": "The angle between a horizontal line and the line from the inner end of the eyebrow to its highest point.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "eyesGuide"
+      ],
+      "preference": {
+        "text": "A gentle upward slope toward the peak, about 6–11° in this guide.",
+        "sources": [
+          "eyesGuide"
+        ]
+      }
     },
     {
       "id": "eyelid-retraction",
@@ -2251,6 +2714,26 @@
       "sources": [
         "eye"
       ]
+    },
+    {
+      "id": "eye-mouth-eye-angle",
+      "term": "Eye–mouth–eye angle",
+      "aliases": [
+        "EME angle",
+        "EME"
+      ],
+      "definition": "The angle at the center of the closed lips between lines drawn to the centers of the two pupils.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "The linked guide gives 47–48°.",
+        "sources": [
+          "ratios"
+        ]
+      }
     },
     {
       "id": "face-card",
@@ -2314,7 +2797,14 @@
       "definition": "A subjective impression of how a face's features and proportions work together.",
       "sources": [
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "The guides favor near-equal facial thirds, about one eye width between the eyes and a jaw slightly narrower than the cheekbones.",
+        "sources": [
+          "proportions",
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "facial-symmetry",
@@ -2327,31 +2817,55 @@
       "definition": "How closely corresponding features on the two sides of a face mirror one another.",
       "sources": [
         "symmetry"
-      ]
+      ],
+      "preference": {
+        "text": "Little visible difference between the left and right sides of the face.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "facial-thirds",
       "term": "Facial thirds",
       "aliases": [],
-      "definition": "The upper, middle and lower sections of the face used in vertical proportion comparisons.",
-      "category": "Forum language",
-      "kind": "Community slang",
+      "definition": "Three vertical sections of the face, measured from the hairline to the brows, the brows to the base of the nose, and the base of the nose to the chin.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
       "sources": [
+        "ratios",
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "Roughly equal thirds. One guide favors a slightly longer middle third, another a slightly longer lower third.",
+        "sources": [
+          "proportions",
+          "ratios"
+        ]
+      }
     },
     {
       "id": "facial-width-to-height-ratio",
       "term": "Facial width-to-height ratio",
       "aliases": [
-        "fWHR"
+        "fWHR",
+        "width to height ratio"
       ],
-      "definition": "A measure comparing facial width across the cheekbones with upper facial height.",
+      "definition": "Width across the cheekbones divided by upper-face height. The two guides measure height from the brows to the top of the upper lip.",
       "category": "Anatomy",
       "kind": "Anatomical term",
       "sources": [
+        "fwhrWiki",
+        "fwhr",
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "About 2:1. One thread gives 1.95–2.05 using the lower brow edge. Another guide gives 1.90–2.05 using mid-brow.",
+        "sources": [
+          "fwhr",
+          "ratios"
+        ]
+      }
     },
     {
       "id": "failo",
@@ -2478,7 +2992,13 @@
       "definition": "An informal term for how far forward facial structures appear in profile.",
       "sources": [
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "Forward projection of both the upper jaw and lower jaw, with a clearly defined chin in profile.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "fox-eye-surgery",
@@ -2504,7 +3024,14 @@
       "definition": "A person's overall build, as discussed in appearance forums.",
       "sources": [
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "For men, a V-shaped torso with broad shoulders that taper to a narrower waist and hips.",
+        "sources": [
+          "frameWiki",
+          "bodyGuide"
+        ]
+      }
     },
     {
       "id": "frame-pickup",
@@ -2592,20 +3119,6 @@
       "category": "Forum language",
       "kind": "Community slang",
       "sources": [
-        "wiki"
-      ]
-    },
-    {
-      "id": "fuel",
-      "term": "-fuel",
-      "aliases": [
-        "fuel"
-      ],
-      "category": "Culture",
-      "kind": "Community slang",
-      "definition": "A suffix for something that strengthens an emotion, reaction or belief.",
-      "sources": [
-        "org",
         "wiki"
       ]
     },
@@ -2831,7 +3344,14 @@
       "sources": [
         "skull",
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "In side view, one guide for men gives 113–125°. Another favors a narrower range of about 115–121°.",
+        "sources": [
+          "proportions",
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "gonial-eversion",
@@ -2844,7 +3364,13 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "Jaw corners that flare outward enough to give the lower face a broad, square outline from the front.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "gonion",
@@ -2855,7 +3381,14 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "A clearly defined jaw corner below the level of the mouth, with some outward flare.",
+        "sources": [
+          "proportions",
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "good-genes-hypothesis",
@@ -2930,7 +3463,14 @@
       "kind": "Clinical term",
       "sources": [
         "ortho"
-      ]
+      ],
+      "preference": {
+        "text": "Little or no visible gum above the top row of teeth during a smile.",
+        "sources": [
+          "smileGuide",
+          "smile"
+        ]
+      }
     },
     {
       "id": "gymcel",
@@ -2978,7 +3518,13 @@
       "definition": "The boundary between the scalp hair and the forehead.",
       "sources": [
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "A full hairline with little recession. The guide’s author favors a slight curve at the temples over a straight edge.",
+        "sources": [
+          "norwoodGuide"
+        ]
+      }
     },
     {
       "id": "halo",
@@ -3022,7 +3568,14 @@
       "definition": "The bony front portion of the roof of the mouth.",
       "sources": [
         "skull"
-      ]
+      ],
+      "preference": {
+        "text": "Several posters favor a wide palate for a broad smile. Others put more weight on the shape of the arch at the front.",
+        "sources": [
+          "smileGuide",
+          "palateForum"
+        ]
+      }
     },
     {
       "id": "hardmaxxing",
@@ -3150,7 +3703,13 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "A visible dip directly below high cheekbones, creating a shadow above the jawline.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "hooded-eyes",
@@ -3161,7 +3720,14 @@
       "kind": "Community slang",
       "sources": [
         "arc"
-      ]
+      ],
+      "preference": {
+        "text": "A fold that covers most of the upper lid, leaving little visible skin above the lashes.",
+        "sources": [
+          "hunterWiki",
+          "eyesGuide"
+        ]
+      }
     },
     {
       "id": "hook-nose",
@@ -3210,7 +3776,13 @@
       "sources": [
         "org2",
         "lex"
-      ]
+      ],
+      "preference": {
+        "text": "For men, deep-set, hooded eyes with a narrow opening and a slightly higher outer corner.",
+        "sources": [
+          "hunterWiki"
+        ]
+      }
     },
     {
       "id": "hypergamy",
@@ -3319,7 +3891,13 @@
       "kind": "Anatomical term",
       "sources": [
         "eye"
-      ]
+      ],
+      "preference": {
+        "text": "A high rim that projects forward beneath the eye.",
+        "sources": [
+          "rimWiki"
+        ]
+      }
     },
     {
       "id": "infraorbital-rim-implant",
@@ -3369,7 +3947,13 @@
       "kind": "Anatomical term",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "About one eye width between the eyes. The guide gives 0.92–1.03 times the average width of one eye opening.",
+        "sources": [
+          "eyesGuide"
+        ]
+      }
     },
     {
       "id": "interproximal-reduction",
@@ -3395,7 +3979,14 @@
       "kind": "Anatomical term",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "Pupil spacing around 45–47% of the width across the cheekbones.",
+        "sources": [
+          "proportions",
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "intrasexual-competition",
@@ -3470,7 +4061,14 @@
       "definition": "The visible contour of the lower jaw area.",
       "sources": [
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "A distinct lower edge with visible corners. One guide for men favors a jaw 88–100% as wide as the cheekbones.",
+        "sources": [
+          "proportions",
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "jbb",
@@ -3691,7 +4289,13 @@
       "definition": "The corner where the eyelids meet farthest from the nose.",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "Slightly above the inner corner. The guide for men puts the upward slope at 5–7°.",
+        "sources": [
+          "proportions"
+        ]
+      }
     },
     {
       "id": "ldar",
@@ -3756,6 +4360,26 @@
       ]
     },
     {
+      "id": "lip-height-ratio",
+      "term": "Lip height ratio",
+      "aliases": [
+        "lower to upper lip ratio",
+        "lower lip to upper lip ratio"
+      ],
+      "definition": "The visible height of the lower lip divided by the visible height of the upper lip.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "A fuller lower lip, about 1.4–1.9 times the height of the upper lip in this guide.",
+        "sources": [
+          "ratios"
+        ]
+      }
+    },
+    {
       "id": "lip-incompetence",
       "term": "Lip incompetence",
       "aliases": [],
@@ -3816,7 +4440,13 @@
       "kind": "Community slang",
       "sources": [
         "arc"
-      ]
+      ],
+      "preference": {
+        "text": "A more compact look, with less vertical distance between the eyes and mouth relative to pupil spacing.",
+        "sources": [
+          "midfaceWiki"
+        ]
+      }
     },
     {
       "id": "lookism",
@@ -3945,7 +4575,34 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "About a third of total face height. One guide for men gives 33%, another guide gives 34–37%.",
+        "sources": [
+          "proportions",
+          "ratios"
+        ]
+      }
+    },
+    {
+      "id": "lower-third-proportion",
+      "term": "Lower third proportion",
+      "aliases": [
+        "L3P",
+        "upper lip to lower third ratio"
+      ],
+      "definition": "In this guide, the distance from the base of the nose to the line where the lips meet divided by the full nose-to-chin distance.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "About 31–33%, leaving roughly two thirds of the lower face below the mouth line.",
+        "sources": [
+          "ratios"
+        ]
+      }
     },
     {
       "id": "lowinhibmaxxing",
@@ -4059,7 +4716,13 @@
       "sources": [
         "skull",
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "A broad lower jaw with distinct rear corners and a chin that projects forward.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "mandibular-body",
@@ -4070,7 +4733,13 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "A long, straight lower edge with little indentation just in front of the jaw angle.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "mandibular-condylar-cartilage",
@@ -4097,7 +4766,14 @@
       "sources": [
         "skull",
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "A tall, clearly visible rear branch that places the jaw corner below the mouth.",
+        "sources": [
+          "analysisGuide",
+          "proportions"
+        ]
+      }
     },
     {
       "id": "manlet",
@@ -4229,22 +4905,13 @@
       "definition": "One of the paired bones that form the upper jaw and contribute to the hard palate and eye socket.",
       "sources": [
         "skull"
-      ]
-    },
-    {
-      "id": "maxxing",
-      "term": "-maxxing",
-      "aliases": [
-        "maxxing",
-        "maxing"
       ],
-      "category": "Looksmaxxing",
-      "kind": "Community slang",
-      "definition": "A suffix for trying to improve or optimize the thing named before it.",
-      "sources": [
-        "org",
-        "lex"
-      ]
+      "preference": {
+        "text": "An upper jaw that projects forward and gives the middle of the face depth in profile.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "medial-canthus",
@@ -4258,7 +4925,13 @@
       "definition": "The corner where the eyelids meet closest to the nose.",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "A sharply defined inner corner that tapers downward toward the nose.",
+        "sources": [
+          "eyesGuide"
+        ]
+      }
     },
     {
       "id": "medmaxxing",
@@ -4331,6 +5004,26 @@
       ]
     },
     {
+      "id": "middle-third",
+      "term": "Middle third",
+      "aliases": [
+        "middle facial third"
+      ],
+      "definition": "The vertical part of the face from the brow line to the base of the nose.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "The measurement guide gives 31–33% of face height. The men’s guide favors a slightly longer middle third at 35%.",
+        "sources": [
+          "ratios",
+          "proportions"
+        ]
+      }
+    },
+    {
       "id": "midface",
       "term": "Midface",
       "aliases": [
@@ -4341,7 +5034,14 @@
       "definition": "The middle region of the face, including the nose and the surrounding cheek area.",
       "sources": [
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "A relatively short distance from eyes to lips, with the cheeks projecting forward in profile.",
+        "sources": [
+          "midfaceWiki",
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "midface-ratio",
@@ -4349,13 +5049,22 @@
       "aliases": [
         "MFR"
       ],
-      "definition": "A comparison of pupil spacing and the vertical distance from eye level to the lips. The archived glossary divides the vertical distance by pupil spacing.",
+      "definition": "Incel Wiki divides the distance from the pupil line to the middle of the lips by pupil spacing. Some guides reverse the ratio and use the nasal root and upper lip as landmarks.",
       "category": "Appearance talk",
       "kind": "Community slang",
       "sources": [
+        "midfaceWiki",
+        "ratios",
         "arc",
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "Close to 1:1, where the two distances are about equal. The nasal-root version of the ratio has a suggested range of 0.95–1.03.",
+        "sources": [
+          "proportions",
+          "ratios"
+        ]
+      }
     },
     {
       "id": "milkmired",
@@ -4510,6 +5219,27 @@
       ]
     },
     {
+      "id": "mouth-to-nose-width-ratio",
+      "term": "Mouth-to-nose width ratio",
+      "aliases": [
+        "mouth to nose ratio",
+        "mouth width to nose width"
+      ],
+      "definition": "The distance between the mouth corners divided by the width across the outer edges of the nostrils.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios",
+        "proportions"
+      ],
+      "preference": {
+        "text": "A mouth about one and a half times as wide as the nose. The men’s guide gives 1.4–1.6.",
+        "sources": [
+          "proportions"
+        ]
+      }
+    },
+    {
       "id": "muscle-theory",
       "term": "Muscle theory",
       "aliases": [],
@@ -4555,7 +5285,13 @@
       "definition": "One of the paired bones forming the upper bridge of the nose.",
       "sources": [
         "skull"
-      ]
+      ],
+      "preference": {
+        "text": "The guide favors a straight line along the bridge of the nose in profile.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "nasal-septum",
@@ -4580,7 +5316,13 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "Shallow folds that are barely visible at rest.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "natty",
@@ -4646,6 +5388,27 @@
       ]
     },
     {
+      "id": "neck-to-jaw-width-ratio",
+      "term": "Neck-to-jaw width ratio",
+      "aliases": [
+        "neck width",
+        "neck to jaw ratio"
+      ],
+      "definition": "Width of the neck viewed from the front divided by the span between the two jaw corners.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios",
+        "proportions"
+      ],
+      "preference": {
+        "text": "A neck nearly as wide as the jaw. One men’s guide gives 90–100% of jaw width.",
+        "sources": [
+          "proportions"
+        ]
+      }
+    },
+    {
       "id": "neet",
       "term": "NEET",
       "aliases": [
@@ -4667,7 +5430,14 @@
       "kind": "Anatomical term",
       "sources": [
         "eye"
-      ]
+      ],
+      "preference": {
+        "text": "The guide favors a positive vector, with the upper cheek projecting in front of the eye in profile.",
+        "sources": [
+          "proportions",
+          "orbital"
+        ]
+      }
     },
     {
       "id": "negging",
@@ -4780,7 +5550,13 @@
       "kind": "Community slang",
       "sources": [
         "arc"
-      ]
+      ],
+      "preference": {
+        "text": "The author favors Norwood 1, with a slight curve at the temples. Some posters prefer the straighter hairline they call “NW0.”",
+        "sources": [
+          "norwoodGuide"
+        ]
+      }
     },
     {
       "id": "np",
@@ -5019,7 +5795,13 @@
       "definition": "The bony cavity that contains the eye and associated structures.",
       "sources": [
         "skull"
-      ]
+      ],
+      "preference": {
+        "text": "For the “hunter eyes” look, the eye sits deep in the socket beneath a pronounced brow ridge.",
+        "sources": [
+          "hunterWiki"
+        ]
+      }
     },
     {
       "id": "orbital-decompression",
@@ -5115,7 +5897,13 @@
       "kind": "Anatomical term",
       "sources": [
         "wiki"
-      ]
+      ],
+      "preference": {
+        "text": "A long eye opening. One guide puts each eye at about one fifth of the width across the cheekbones.",
+        "sources": [
+          "ratios"
+        ]
+      }
     },
     {
       "id": "paternity-assurance",
@@ -5185,7 +5973,14 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "A relatively short groove with pronounced ridges. One men’s guide favors a chin about 2–2.5 times as tall as the philtrum.",
+        "sources": [
+          "analysisGuide",
+          "proportions"
+        ]
+      }
     },
     {
       "id": "physical-attractiveness",
@@ -5197,17 +5992,6 @@
       "sources": [
         "eastwick",
         "met"
-      ]
-    },
-    {
-      "id": "pill",
-      "term": "-pill",
-      "aliases": [],
-      "category": "Culture",
-      "kind": "Community slang",
-      "definition": "A suffix that frames a belief or interpretation as a revelation. The metaphor draws on The Matrix.",
-      "sources": [
-        "jaapl"
       ]
     },
     {
@@ -5271,7 +6055,13 @@
       "kind": "Clinical term",
       "sources": [
         "chin"
-      ]
+      ],
+      "preference": {
+        "text": "A distinct forward point in profile, paired with a broad, square chin from the front.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "pois",
@@ -5320,6 +6110,26 @@
       ]
     },
     {
+      "id": "positive-orbital-vector",
+      "term": "Positive orbital vector",
+      "aliases": [
+        "positive vector"
+      ],
+      "definition": "A side profile in which the upper cheek beneath the eye projects farther forward than the front of the eye.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "orbital"
+      ],
+      "preference": {
+        "text": "A smooth transition from the lower eyelid to a projecting upper cheek, with little visible hollowing.",
+        "sources": [
+          "orbital",
+          "proportions"
+        ]
+      }
+    },
+    {
       "id": "potato-face",
       "term": "Potato face",
       "aliases": [],
@@ -5366,7 +6176,13 @@
         "org2",
         "eye",
         "lex"
-      ]
+      ],
+      "preference": {
+        "text": "A narrower opening with a raised outer corner, often called “hunter eyes.”",
+        "sources": [
+          "hunterWiki"
+        ]
+      }
     },
     {
       "id": "protocel",
@@ -5815,7 +6631,13 @@
       "kind": "Anatomical term",
       "sources": [
         "eye"
-      ]
+      ],
+      "preference": {
+        "text": "No band of white above or below the iris when looking straight ahead.",
+        "sources": [
+          "eyesGuide"
+        ]
+      }
     },
     {
       "id": "seamaxxing",
@@ -5941,6 +6763,48 @@
       ]
     },
     {
+      "id": "shoulder-to-hip-width-ratio",
+      "term": "Shoulder-to-hip width ratio",
+      "aliases": [
+        "shoulder hip ratio",
+        "bideltoid to hip ratio"
+      ],
+      "definition": "The width across the outer shoulder muscles divided by the width across the hips, viewed from the front.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "torso"
+      ],
+      "preference": {
+        "text": "Shoulders noticeably wider than the hips, giving the torso a V-shaped outline.",
+        "sources": [
+          "bodyGuide",
+          "torso"
+        ]
+      }
+    },
+    {
+      "id": "shoulder-to-waist-ratio",
+      "term": "Shoulder-to-waist ratio",
+      "aliases": [
+        "SWR",
+        "shoulder waist ratio",
+        "bideltoid to waist ratio"
+      ],
+      "definition": "Shoulder width across the outer deltoids divided by waist width at its narrowest point. Both widths are measured straight across from the front.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "torso"
+      ],
+      "preference": {
+        "text": "Broad shoulders tapering to a narrow waist. The guide lists ratios from 1.6:1 to 2.2:1.",
+        "sources": [
+          "torso"
+        ]
+      }
+    },
+    {
       "id": "sig",
       "term": "SIG",
       "aliases": [
@@ -6021,7 +6885,13 @@
       "definition": "A looksmaxxing label for trying to improve the appearance of the skin.",
       "sources": [
         "org"
-      ]
+      ],
+      "preference": {
+        "text": "Clear, even skin with a smooth surface and few visible blemishes or acne scars.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "skull-size-theory",
@@ -6379,7 +7249,14 @@
       "kind": "Anatomical term",
       "sources": [
         "eye"
-      ]
+      ],
+      "preference": {
+        "text": "The hooded look leaves little upper lid visible and a less conspicuous hollow beneath the brow.",
+        "sources": [
+          "hunterWiki",
+          "eyesGuide"
+        ]
+      }
     },
     {
       "id": "surgerymaxxing",
@@ -6579,6 +7456,28 @@
       ]
     },
     {
+      "id": "total-facial-height-to-width-ratio",
+      "term": "Total facial height-to-width ratio",
+      "aliases": [
+        "TFWHR",
+        "total facial width-to-height ratio",
+        "face length to width ratio"
+      ],
+      "definition": "Full height from the hairline to the chin divided by cheekbone width. Some forums call this TFWHR even though height goes on top.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "ratios",
+        "proportions"
+      ],
+      "preference": {
+        "text": "A face about 1.3–1.4 times as tall as it is wide in the men’s guide.",
+        "sources": [
+          "proportions"
+        ]
+      }
+    },
+    {
       "id": "transmaxxing",
       "term": "Transmaxxing",
       "aliases": [],
@@ -6674,7 +7573,13 @@
       "kind": "Anatomical term",
       "sources": [
         "eye"
-      ]
+      ],
+      "preference": {
+        "text": "A smooth contour from the lower lid into the upper cheek, with little hollowing.",
+        "sources": [
+          "orbital"
+        ]
+      }
     },
     {
       "id": "underbite",
@@ -6709,7 +7614,55 @@
       "kind": "Community slang",
       "sources": [
         "arc"
-      ]
+      ],
+      "preference": {
+        "text": "Little or no upper lid visible above the lashes when looking straight ahead.",
+        "sources": [
+          "eyesGuide"
+        ]
+      }
+    },
+    {
+      "id": "upper-third",
+      "term": "Upper third",
+      "aliases": [
+        "upper facial third"
+      ],
+      "definition": "The vertical part of the face between the central hairline and the brow line.",
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "sources": [
+        "ratios"
+      ],
+      "preference": {
+        "text": "Roughly one third of face height. The measurement guide gives 30–32%, and the men’s guide gives 33%.",
+        "sources": [
+          "ratios",
+          "proportions"
+        ]
+      }
+    },
+    {
+      "id": "v-taper",
+      "term": "V-taper",
+      "aliases": [
+        "V shape",
+        "V-shaped torso"
+      ],
+      "definition": "A torso that narrows from the shoulders and upper back toward the waist.",
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "sources": [
+        "frameWiki",
+        "bodyGuide"
+      ],
+      "preference": {
+        "text": "Broad shoulders and a rib cage wider than the hips, with a comparatively narrow waist.",
+        "sources": [
+          "frameWiki",
+          "bodyGuide"
+        ]
+      }
     },
     {
       "id": "variability-hypothesis",
@@ -6746,7 +7699,13 @@
       "kind": "Anatomical term",
       "sources": [
         "fac"
-      ]
+      ],
+      "preference": {
+        "text": "A crisp lip outline with a distinct Cupid’s bow at the center of the upper lip.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "virgincel",
@@ -7007,7 +7966,14 @@
       "definition": "The bony bridge at the side of the skull formed by parts of the zygomatic and temporal bones.",
       "sources": [
         "skull"
-      ]
+      ],
+      "preference": {
+        "text": "A broad cheekbone span that gives the face its widest point above the jaw.",
+        "sources": [
+          "analysisGuide",
+          "ratios"
+        ]
+      }
     },
     {
       "id": "zygomatic-bone",
@@ -7023,7 +7989,13 @@
       "sources": [
         "skull",
         "org2"
-      ]
+      ],
+      "preference": {
+        "text": "High cheekbones that project out to the sides and cast a distinct shadow beneath them.",
+        "sources": [
+          "analysisGuide"
+        ]
+      }
     },
     {
       "id": "zyzz",
