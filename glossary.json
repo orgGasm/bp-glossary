@@ -1,0 +1,1405 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "gym": {
+      "title": "Incel Wiki · Gymmaxxing",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Gymmaxxing",
+      "checkedOn": "2026-12-16"
+    },
+    "looks": {
+      "title": "Incel Wiki · Looksmaxing",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Looksmaxing",
+      "checkedOn": "2026-12-16"
+    },
+    "bottleneck": {
+      "title": "Incel Wiki · Looks bottleneck",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Looks_Bottleneck",
+      "checkedOn": "2026-12-16"
+    },
+    "wiki": {
+      "title": "Incel Wiki · Incel Glossary",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Incel_Glossary",
+      "checkedOn": "2026-12-16"
+    },
+    "sb": {
+      "title": "Incel Wiki · Scientific Blackpill",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Scientific_Blackpill",
+      "checkedOn": "2026-12-16"
+    },
+    "pretty": {
+      "title": "Incel Wiki · Pretty Boy",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Pretty_boy",
+      "checkedOn": "2026-12-16"
+    },
+    "alpha": {
+      "title": "Incel Wiki · Dominance hierarchy",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Alpha_male",
+      "checkedOn": "2026-12-16"
+    },
+    "face": {
+      "title": "Incel Wiki · Facemaxxing",
+      "type": "Community usage",
+      "url": "https://incels.wiki/w/Facemaxxing",
+      "checkedOn": "2026-12-16"
+    },
+    "org": {
+      "title": "Looksmax.org · Org lingo encyclopedia",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/the-ultimate-org-lingo-encyclopedia-greys-gtfih.2309493/",
+      "checkedOn": "2026-12-16"
+    },
+    "org2": {
+      "title": "Looksmax.org · BP/LM slang thread",
+      "type": "Community usage",
+      "url": "https://looksmax.org/threads/every-bp-lm-slang-word-meaning.2564939/",
+      "checkedOn": "2026-12-16"
+    },
+    "eu": {
+      "title": "EU Radicalisation Awareness Network · Incel overview",
+      "type": "Research and context",
+      "url": "https://home-affairs.ec.europa.eu/system/files/2021-10/ran_incels_first_scan_of_phenomen_and_relevance_challenges_for_p-cve_202110_en.pdf#page=5",
+      "checkedOn": "2026-12-16"
+    },
+    "lex": {
+      "title": "Center for Countering Digital Hate · The Looks Trap lexicon",
+      "type": "Research and context",
+      "url": "https://a.storyblok.com/f/295440642966683/x/df61be2bca/the-looks-trap.pdf#page=16",
+      "checkedOn": "2026-12-16"
+    },
+    "jaapl": {
+      "title": "JAAPL · Incel terminology table",
+      "type": "Research and context",
+      "url": "https://jaapl.org/content/jaapl/50/3/440.full.pdf#page=3",
+      "checkedOn": "2026-12-16"
+    },
+    "diffusion": {
+      "title": "Digital Subcultural Diffusion Theory · Forum and social media study",
+      "type": "Research and context",
+      "url": "https://journals.sagepub.com/doi/10.1177/17416590251387245",
+      "checkedOn": "2026-12-16"
+    },
+    "anomie": {
+      "title": "Taking the Black Pill · Study of online incel culture",
+      "type": "Research and context",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/01639625.2023.2263613",
+      "checkedOn": "2026-12-16"
+    },
+    "turing": {
+      "title": "Alan Turing Institute CETaS · Online misogyny report",
+      "type": "Research and context",
+      "url": "https://cetas.turing.ac.uk/publications/looksmaxxing-mass-shootings-radicalisation-and-online-misogyny",
+      "checkedOn": "2026-12-16"
+    },
+    "eastwick": {
+      "title": "Eastwick & Finkel · Speed-dating study",
+      "type": "Research and context",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18211175/",
+      "checkedOn": "2026-12-16"
+    },
+    "met": {
+      "title": "Eastwick et al. · Mate evaluation theory",
+      "type": "Research and context",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35389716/",
+      "checkedOn": "2026-12-16"
+    },
+    "symmetry": {
+      "title": "Little et al. · Facial attractiveness research review",
+      "type": "Research and context",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21536551/",
+      "checkedOn": "2026-12-16"
+    },
+    "skull": {
+      "title": "OpenStax · Anatomy and Physiology, The Skull",
+      "type": "Reference",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "checkedOn": "2026-12-16"
+    },
+    "stats": {
+      "title": "OpenStax · Introductory Statistics, Sampling and Variation",
+      "type": "Reference",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+      "checkedOn": "2026-12-16"
+    },
+    "aao": {
+      "title": "American Association of Orthodontists · Mewing",
+      "type": "Clinical reference",
+      "url": "https://aaoinfo.org/whats-trending/is-mewing-bad-for-you/",
+      "checkedOn": "2026-12-16"
+    },
+    "nhs": {
+      "title": "NHS · Body dysmorphic disorder",
+      "type": "Clinical reference",
+      "url": "https://www.nhs.uk/mental-health/conditions/body-dysmorphia/",
+      "checkedOn": "2026-12-16"
+    }
+  },
+  "entries": [
+    {
+      "id": "alpha-male",
+      "term": "Alpha male",
+      "aliases": [
+        "alpha"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A label for a man viewed as dominant or highly desirable in an informal social hierarchy.",
+      "context": "This is a role in a community model of status.",
+      "sources": [
+        "alpha",
+        "jaapl"
+      ]
+    },
+    {
+      "id": "ascend",
+      "term": "Ascend",
+      "aliases": [
+        "ascension",
+        "ascending"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "To improve one's perceived appearance or dating circumstances. On incel forums it can specifically mean finding a partner or becoming sexually active.",
+      "sources": [
+        "org",
+        "wiki"
+      ]
+    },
+    {
+      "id": "avi",
+      "term": "Avi",
+      "aliases": [
+        "avatar"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "Shorthand for a forum profile image.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "blackpill",
+      "term": "Blackpill",
+      "aliases": [
+        "BP",
+        "black pill",
+        "blackpilled"
+      ],
+      "category": "Culture",
+      "kind": "Community claim",
+      "definition": "A fatalistic worldview that treats appearance and inherited traits as decisive for romantic outcomes.",
+      "context": "Dating studies describe patterns in particular settings. They cannot establish a fixed future for an individual.",
+      "sources": [
+        "wiki",
+        "eu",
+        "eastwick"
+      ]
+    },
+    {
+      "id": "bluepill",
+      "term": "Bluepill",
+      "aliases": [
+        "blue pill",
+        "bluepilled"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A label for conventional beliefs about dating or for people perceived to reject manosphere explanations.",
+      "sources": [
+        "org",
+        "eu"
+      ]
+    },
+    {
+      "id": "body-dysmorphic-disorder",
+      "term": "Body dysmorphic disorder",
+      "aliases": [
+        "BDD",
+        "body dysmorphia"
+      ],
+      "category": "Evidence",
+      "kind": "Clinical term",
+      "definition": "A mental health condition involving persistent, distressing preoccupation with perceived appearance flaws.",
+      "sources": [
+        "nhs"
+      ]
+    },
+    {
+      "id": "bone-smashing",
+      "term": "Bone smashing",
+      "aliases": [
+        "bonesmashing"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community claim",
+      "definition": "A harmful trend that claims facial injury can improve bone shape.",
+      "context": "This involves injury risk and is covered here to identify the claim.",
+      "sources": [
+        "lex",
+        "turing"
+      ]
+    },
+    {
+      "id": "brow-ridge",
+      "term": "Brow ridge",
+      "aliases": [
+        "supraorbital ridge"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The bony prominence above the eyes.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "canthal-tilt",
+      "term": "Canthal tilt",
+      "aliases": [
+        "eye corner angle"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The slope of a line drawn between the inner and outer corners of an eye.",
+      "context": "An angle describes geometry. Preference for any particular angle is a separate question.",
+      "sources": [
+        "org2",
+        "lex"
+      ]
+    },
+    {
+      "id": "causation",
+      "term": "Causation",
+      "aliases": [
+        "causal effect"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "A relationship in which a change in one factor produces a change in an outcome.",
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "chad",
+      "term": "Chad",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "An archetype of a man portrayed as conventionally attractive and sexually successful.",
+      "context": "The archetype compresses assumptions about appearance and dating into a fictional social type.",
+      "sources": [
+        "lex",
+        "jaapl"
+      ]
+    },
+    {
+      "id": "confounding",
+      "term": "Confounding",
+      "aliases": [
+        "confounder",
+        "confounding variable"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "A problem in which the influence of another factor is entangled with the relationship under study.",
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "cope",
+      "term": "Cope",
+      "aliases": [
+        "coping"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A dismissive label for an explanation or reassurance that the speaker thinks helps someone avoid an unwelcome conclusion.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "correlation",
+      "term": "Correlation",
+      "aliases": [],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "A statistical association between two variables. An association alone leaves open how it arose.",
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "descend",
+      "term": "Descend",
+      "aliases": [
+        "descending"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "To be perceived as losing attractiveness or slipping in a forum's informal hierarchy.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "dnr",
+      "term": "DNR",
+      "aliases": [
+        "did not read"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "Forum shorthand for skipping a post or thread.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "dwbi",
+      "term": "DWBI",
+      "aliases": [
+        "don't worry about it"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "An initialism for a casual reassurance or dismissal.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "face-theory",
+      "term": "Face theory",
+      "aliases": [
+        "face law"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community claim",
+      "definition": "The forum claim that facial appearance outweighs other qualities in dating.",
+      "context": "A speed-date study measures initial responses in one setting. It does not establish an overriding rule for relationships.",
+      "sources": [
+        "wiki",
+        "eastwick"
+      ]
+    },
+    {
+      "id": "facemaxxing",
+      "term": "Facemaxxing",
+      "aliases": [
+        "face maxxing"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A looksmaxxing label focused on changing the appearance of the face.",
+      "sources": [
+        "face"
+      ]
+    },
+    {
+      "id": "facial-averageness",
+      "term": "Facial averageness",
+      "aliases": [
+        "averageness"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "How close a face's features are to the average features in a particular reference set.",
+      "sources": [
+        "symmetry"
+      ]
+    },
+    {
+      "id": "facial-harmony",
+      "term": "Facial harmony",
+      "aliases": [
+        "harmony"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A subjective impression of how a face's features and proportions work together.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "facial-symmetry",
+      "term": "Facial symmetry",
+      "aliases": [
+        "face symmetry"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "How closely corresponding features on the two sides of a face mirror one another.",
+      "sources": [
+        "symmetry"
+      ]
+    },
+    {
+      "id": "failo",
+      "term": "Failo",
+      "aliases": [
+        "failo effect"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "Forum slang for a trait judged to detract from appearance. It can also refer to the negative assumptions users expect other people to draw from appearance.",
+      "sources": [
+        "org",
+        "wiki"
+      ]
+    },
+    {
+      "id": "fakecel",
+      "term": "Fakecel",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A gatekeeping label for someone a forum suspects is misrepresenting their celibacy or could readily find a partner.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "id": "forward-growth",
+      "term": "Forward growth",
+      "aliases": [
+        "facial projection"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "An informal term for how far forward facial structures appear in profile.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "frame",
+      "term": "Frame",
+      "aliases": [
+        "body frame"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A person's overall build, as discussed in appearance forums.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "fraud",
+      "term": "Fraud",
+      "aliases": [
+        "frauding"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A forum label for someone whose appearance is perceived as misleading, or for the presentation that supposedly creates that impression.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "fuel",
+      "term": "-fuel",
+      "aliases": [
+        "fuel"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A suffix for something that strengthens an emotion, reaction or belief.",
+      "sources": [
+        "org",
+        "wiki"
+      ]
+    },
+    {
+      "id": "gigachad",
+      "term": "Gigachad",
+      "aliases": [
+        "giga chad"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "An exaggerated version of the Chad archetype, often used as a meme.",
+      "sources": [
+        "org2",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "gonial-angle",
+      "term": "Gonial angle",
+      "aliases": [
+        "mandibular angle",
+        "jaw angle"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The angle at the back of the lower jaw where its body meets the rising branch.",
+      "sources": [
+        "skull",
+        "org2"
+      ]
+    },
+    {
+      "id": "grey",
+      "term": "Grey",
+      "aliases": [
+        "gray",
+        "greycel"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A low-post-count user on Looksmax.org. The nickname refers to the color used for newer accounts.",
+      "sources": [
+        "org",
+        "org2"
+      ]
+    },
+    {
+      "id": "gymmaxxing",
+      "term": "Gymmaxxing",
+      "aliases": [
+        "gym maxxing",
+        "gymcelling"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "Using gym training as part of an effort to change one's appearance.",
+      "sources": [
+        "gym"
+      ]
+    },
+    {
+      "id": "hairline",
+      "term": "Hairline",
+      "aliases": [],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The boundary between the scalp hair and the forehead.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "halo",
+      "term": "Halo",
+      "aliases": [],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A feature that forum users believe makes an especially favorable contribution to someone's overall appearance.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "hard-palate",
+      "term": "Hard palate",
+      "aliases": [],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The bony front portion of the roof of the mouth.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "hardmaxxing",
+      "term": "Hardmaxxing",
+      "aliases": [
+        "hardmaxing",
+        "hardmax"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "An informal umbrella for invasive or higher-risk approaches to changing appearance. Usage varies across communities.",
+      "context": "Forum terminology groups together interventions with very different risks and evidence.",
+      "sources": [
+        "org",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "hopefuel",
+      "term": "Hopefuel",
+      "aliases": [
+        "hope fuel"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A post, example or idea that gives a reader hope.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "hunter-eyes",
+      "term": "Hunter eyes",
+      "aliases": [],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "An appearance archetype for narrow-looking eyes that some communities associate with a dominant expression.",
+      "sources": [
+        "org2",
+        "lex"
+      ]
+    },
+    {
+      "id": "hypergamy",
+      "term": "Hypergamy",
+      "aliases": [],
+      "category": "Evidence",
+      "kind": "Community claim",
+      "definition": "In blackpill discourse, the claim that women seek partners higher in status or perceived attractiveness as a general rule.",
+      "context": "The label is used differently across fields. Results on stated preferences or immediate attraction cannot establish this universal claim.",
+      "sources": [
+        "eu",
+        "eastwick"
+      ]
+    },
+    {
+      "id": "incel",
+      "term": "Incel",
+      "aliases": [
+        "involuntary celibate",
+        "inceldom"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A term for someone who wants sexual or romantic relationships and experiences their absence as involuntary. It also names an online subculture.",
+      "sources": [
+        "eu"
+      ]
+    },
+    {
+      "id": "jawline",
+      "term": "Jawline",
+      "aliases": [],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The visible contour of the lower jaw area.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "jestermaxxing",
+      "term": "Jestermaxxing",
+      "aliases": [
+        "jester maxxing"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "Playing up humor or clownish behavior in an attempt to gain social attention or approval.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "lacrimal-bone",
+      "term": "Lacrimal bone",
+      "aliases": [],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "A small paired bone contributing to the inner wall of each orbit near the tear drainage pathway.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "lateral-canthus",
+      "term": "Lateral canthus",
+      "aliases": [
+        "outer canthus",
+        "outer eye corner"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The corner where the eyelids meet farthest from the nose.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "id": "lookism",
+      "term": "Lookism",
+      "aliases": [
+        "appearance discrimination"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "Unequal treatment based on physical appearance. Forum users sometimes apply the term more broadly to the perceived influence of appearance.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "looks-bottleneck",
+      "term": "Looks bottleneck",
+      "aliases": [],
+      "category": "Appearance talk",
+      "kind": "Community claim",
+      "definition": "An Incel Wiki hypothesis that men evolved to be less physically attractive to women than women are to men.",
+      "context": "This evolutionary explanation is speculative. A difference observed in one dating setting would not establish an evolutionary cause.",
+      "sources": [
+        "bottleneck",
+        "eastwick"
+      ]
+    },
+    {
+      "id": "looksmatch",
+      "term": "Looksmatch",
+      "aliases": [
+        "looks match"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "Someone judged by a speaker to have roughly comparable physical attractiveness to another person.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "looksmaxxing",
+      "term": "Looksmaxxing",
+      "aliases": [
+        "looksmaxing",
+        "looksmax",
+        "looksmaxxer",
+        "LM"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A broad internet term for efforts to change or improve one's appearance. It spans everyday grooming and medical interventions.",
+      "sources": [
+        "org",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "malocclusion",
+      "term": "Malocclusion",
+      "aliases": [
+        "bite misalignment"
+      ],
+      "category": "Anatomy",
+      "kind": "Clinical term",
+      "definition": "Misalignment in how the upper and lower teeth meet.",
+      "sources": [
+        "aao"
+      ]
+    },
+    {
+      "id": "mandible",
+      "term": "Mandible",
+      "aliases": [
+        "lower jaw",
+        "lower jawbone"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The movable lower jawbone, which supports the lower teeth.",
+      "sources": [
+        "skull",
+        "org2"
+      ]
+    },
+    {
+      "id": "mandibular-ramus",
+      "term": "Mandibular ramus",
+      "aliases": [
+        "ramus"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The branch of the lower jaw that rises behind the teeth on each side.",
+      "sources": [
+        "skull",
+        "org2"
+      ]
+    },
+    {
+      "id": "manosphere",
+      "term": "Manosphere",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A loose network of online communities focused on masculinity and gender. Different groups have different goals and beliefs.",
+      "sources": [
+        "diffusion",
+        "eu"
+      ]
+    },
+    {
+      "id": "mate-evaluation-theory",
+      "term": "Mate evaluation theory",
+      "aliases": [
+        "MET"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "A framework that attributes judgments about possible partners to characteristics of the target, the observer and the particular relationship.",
+      "sources": [
+        "met"
+      ]
+    },
+    {
+      "id": "maxilla",
+      "term": "Maxilla",
+      "aliases": [
+        "maxillae",
+        "upper jaw"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "One of the paired bones that form the upper jaw and contribute to the hard palate and eye socket.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "maxxing",
+      "term": "-maxxing",
+      "aliases": [
+        "maxxing",
+        "maxing"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A suffix for trying to improve or optimize the thing named before it.",
+      "sources": [
+        "org",
+        "lex"
+      ]
+    },
+    {
+      "id": "medial-canthus",
+      "term": "Medial canthus",
+      "aliases": [
+        "inner canthus",
+        "inner eye corner"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The corner where the eyelids meet closest to the nose.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "id": "mewing",
+      "term": "Mewing",
+      "aliases": [],
+      "category": "Appearance talk",
+      "kind": "Community claim",
+      "definition": "A social-media trend claiming that changing tongue posture can remodel the jawline.",
+      "context": "The American Association of Orthodontists says the reshaping claims lack scientific support and warns of potential dental and bite problems.",
+      "sources": [
+        "lex",
+        "aao"
+      ]
+    },
+    {
+      "id": "midface",
+      "term": "Midface",
+      "aliases": [
+        "mid-face"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The middle region of the face, including the nose and the surrounding cheek area.",
+      "sources": [
+        "org2"
+      ]
+    },
+    {
+      "id": "mirin",
+      "term": "Mirin",
+      "aliases": [
+        "admiring"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A casual expression of admiration for someone or something posted on a forum.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "mog",
+      "term": "Mog",
+      "aliases": [
+        "mogging",
+        "mogged"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "To be perceived as outshining another person, usually in appearance.",
+      "sources": [
+        "org",
+        "lex"
+      ]
+    },
+    {
+      "id": "moneymaxxing",
+      "term": "Moneymaxxing",
+      "aliases": [
+        "money maxxing"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "An attempt to improve one's financial situation, framed in some forums as a way to change social or dating outcomes.",
+      "sources": [
+        "anomie"
+      ]
+    },
+    {
+      "id": "nasal-bone",
+      "term": "Nasal bone",
+      "aliases": [
+        "nasal bones"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "One of the paired bones forming the upper bridge of the nose.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "nasal-septum",
+      "term": "Nasal septum",
+      "aliases": [],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The partition separating the right and left internal nasal passages.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "normie",
+      "term": "Normie",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A person seen as ordinary or outside a subculture. Some forums also use it as a middle category in their appearance hierarchies.",
+      "sources": [
+        "org2",
+        "jaapl"
+      ]
+    },
+    {
+      "id": "orbit",
+      "term": "Orbit",
+      "aliases": [
+        "eye socket"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The bony cavity that contains the eye and associated structures.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "orthognathic-surgery",
+      "term": "Orthognathic surgery",
+      "aliases": [
+        "corrective jaw surgery"
+      ],
+      "category": "Anatomy",
+      "kind": "Clinical term",
+      "definition": "Surgery that repositions one or both jaws as part of care for certain jaw alignment problems.",
+      "sources": [
+        "aao"
+      ]
+    },
+    {
+      "id": "physical-attractiveness",
+      "term": "Physical attractiveness",
+      "aliases": [],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "How appealing someone judges another person's appearance to be.",
+      "context": "Research can measure judgments under specified conditions. Different raters, samples and settings can give different results.",
+      "sources": [
+        "eastwick",
+        "met"
+      ]
+    },
+    {
+      "id": "pill",
+      "term": "-pill",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A suffix that frames a belief or interpretation as a revelation. The metaphor draws on The Matrix.",
+      "sources": [
+        "jaapl"
+      ]
+    },
+    {
+      "id": "population",
+      "term": "Population",
+      "aliases": [],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "The larger group a study aims to describe.",
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "pretty-boy",
+      "term": "Pretty boy",
+      "aliases": [
+        "prettyboy"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A male appearance archetype associated with youthful or softer-looking features.",
+      "sources": [
+        "org2",
+        "pretty"
+      ]
+    },
+    {
+      "id": "prey-eyes",
+      "term": "Prey eyes",
+      "aliases": [],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A contrasting community archetype usually applied to rounder-looking eyes. The predator and prey metaphor reflects forum judgments.",
+      "sources": [
+        "org2",
+        "lex"
+      ]
+    },
+    {
+      "id": "psl-scale",
+      "term": "PSL scale",
+      "aliases": [
+        "PSL",
+        "PSL rating"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "An informal numerical rating convention for appearance associated with the forums PUAHate, SlutHate and Lookism.",
+      "context": "Treat a rating as an expression of a community's preferences.",
+      "sources": [
+        "lex",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "redpill",
+      "term": "Redpill",
+      "aliases": [
+        "red pill",
+        "redpilled"
+      ],
+      "category": "Culture",
+      "kind": "Community claim",
+      "definition": "A label for accepting what manosphere users present as hidden truths about dating and gender. Some variants emphasize changing one's appearance or status.",
+      "context": "The label covers several ideological strands with different claims.",
+      "sources": [
+        "org",
+        "eu"
+      ]
+    },
+    {
+      "id": "sample",
+      "term": "Sample",
+      "aliases": [],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "The subset of a population that is observed or measured in a study.",
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "sampling-bias",
+      "term": "Sampling bias",
+      "aliases": [
+        "biased sample"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "Error that can arise when the way participants are selected systematically skews what the sample represents.",
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "scientific-blackpill",
+      "term": "Scientific Blackpill",
+      "aliases": [
+        "Scientific BP"
+      ],
+      "category": "Culture",
+      "kind": "Community claim",
+      "definition": "An Incel Wiki project that collects and interprets research on attraction, dating and social outcomes through a blackpill framework.",
+      "context": "Read the original studies for their methods, samples and limitations. The compilation's conclusions reflect editorial choices.",
+      "sources": [
+        "sb",
+        "anomie"
+      ]
+    },
+    {
+      "id": "sexual-dimorphism",
+      "term": "Sexual dimorphism",
+      "aliases": [
+        "dimorphism"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "Typical physical differences between sexes within a species. The distributions of individual traits can overlap.",
+      "sources": [
+        "org2",
+        "symmetry"
+      ]
+    },
+    {
+      "id": "sexual-market-value",
+      "term": "Sexual market value",
+      "aliases": [
+        "SMV"
+      ],
+      "category": "Evidence",
+      "kind": "Community claim",
+      "definition": "A forum concept that treats a person's perceived dating desirability as a comparable market value.",
+      "context": "Studies of attraction can account for the unique response of one person to another.",
+      "sources": [
+        "wiki",
+        "met"
+      ]
+    },
+    {
+      "id": "skinmaxxing",
+      "term": "Skinmaxxing",
+      "aliases": [
+        "skin maxxing"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A looksmaxxing label for trying to improve the appearance of the skin.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "softmaxxing",
+      "term": "Softmaxxing",
+      "aliases": [
+        "softmaxing",
+        "softmax"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "An informal label for appearance changes people generally consider less invasive, such as grooming or styling.",
+      "sources": [
+        "org",
+        "lex"
+      ]
+    },
+    {
+      "id": "speed-dating-study",
+      "term": "Speed-dating study",
+      "aliases": [
+        "speed dating study"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "Research that observes responses to short encounters with several potential partners. The design can capture immediate interest in an in-person setting.",
+      "sources": [
+        "eastwick"
+      ]
+    },
+    {
+      "id": "stacy",
+      "term": "Stacy",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "An archetype of a conventionally attractive woman imagined as having high social or dating status.",
+      "sources": [
+        "jaapl"
+      ]
+    },
+    {
+      "id": "stated-preference",
+      "term": "Stated preference",
+      "aliases": [
+        "ideal partner preference"
+      ],
+      "category": "Evidence",
+      "kind": "Research concept",
+      "definition": "A preference someone reports, for example when asked what traits they want in a partner.",
+      "sources": [
+        "eastwick"
+      ]
+    },
+    {
+      "id": "statusmaxxing",
+      "term": "Statusmaxxing",
+      "aliases": [
+        "status maxxing"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "Trying to increase one's reputation or standing, sometimes framed as a route to better dating prospects.",
+      "sources": [
+        "looks"
+      ]
+    },
+    {
+      "id": "sub5",
+      "term": "Sub5",
+      "aliases": [
+        "sub 5",
+        "sub-5"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A category used in appearance-rating communities for people participants consider below a numerical threshold. It also appears as a social-media identity label.",
+      "sources": [
+        "lex",
+        "diffusion"
+      ]
+    },
+    {
+      "id": "temporomandibular-joint",
+      "term": "Temporomandibular joint",
+      "aliases": [
+        "TMJ"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The joint on each side where the lower jaw articulates with the skull.",
+      "sources": [
+        "aao",
+        "skull"
+      ]
+    },
+    {
+      "id": "tiered-normie-labels",
+      "term": "Tiered normie labels",
+      "aliases": [
+        "HTN",
+        "MTN",
+        "LTN",
+        "high tier normie",
+        "mid tier normie",
+        "low tier normie"
+      ],
+      "category": "Appearance talk",
+      "kind": "Community slang",
+      "definition": "A set of high, middle and low categories in an informal forum hierarchy.",
+      "sources": [
+        "lex"
+      ]
+    },
+    {
+      "id": "trucel",
+      "term": "Trucel",
+      "aliases": [
+        "truecel"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A gatekeeping label forums apply to someone they regard as genuinely or permanently involuntarily celibate.",
+      "context": "The label expresses a community judgment about somebody's prospects.",
+      "sources": [
+        "eu"
+      ]
+    },
+    {
+      "id": "volcel",
+      "term": "Volcel",
+      "aliases": [
+        "voluntary celibate"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A person who describes celibacy as a choice.",
+      "sources": [
+        "jaapl"
+      ]
+    },
+    {
+      "id": "vomer",
+      "term": "Vomer",
+      "aliases": [],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "A thin bone contributing to the lower portion of the nasal septum.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "water",
+      "term": "Water",
+      "aliases": [],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A reply suggesting that a statement is obvious.",
+      "sources": [
+        "org"
+      ]
+    },
+    {
+      "id": "whitepill",
+      "term": "Whitepill",
+      "aliases": [
+        "white pill",
+        "whitepilled"
+      ],
+      "category": "Culture",
+      "kind": "Community slang",
+      "definition": "A term for a more hopeful or accepting response to blackpill ideas. Some users use it for rejecting those ideas altogether.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "id": "zygomatic-arch",
+      "term": "Zygomatic arch",
+      "aliases": [],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "The bony bridge at the side of the skull formed by parts of the zygomatic and temporal bones.",
+      "sources": [
+        "skull"
+      ]
+    },
+    {
+      "id": "zygomatic-bone",
+      "term": "Zygomatic bone",
+      "aliases": [
+        "zygoma",
+        "zygos",
+        "cheekbone"
+      ],
+      "category": "Anatomy",
+      "kind": "Anatomical term",
+      "definition": "A paired facial bone that forms the prominence of the cheek and part of the orbit.",
+      "sources": [
+        "skull",
+        "org2"
+      ]
+    }
+  ]
+}
