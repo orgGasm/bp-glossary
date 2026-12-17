@@ -1,6 +1,12 @@
 # BP Glossary
 
-A mobile-first, installable reference for blackpill and looksmaxxing terminology. This edition contains 535 distinct entries. 80 entries include a short **Forum preference** beneath the definition. These notes describe preferences from the linked discussions, which sometimes disagree. Community sources document usage. Research and clinical references provide context. Favorites are stored on the current browser/device. The glossary works offline once its first online visit finishes caching. External source pages require internet access.
+A mobile-first, installable reference for blackpill and looksmaxxing terminology. This edition contains 695 distinct entries. The **Slang** category includes 166 terms used in current livestreams, edits, forum posts and dating discussions. Some predate their recent popularity. 80 entries include a short **Forum preference** beneath the definition. These notes describe preferences from the linked discussions, which sometimes disagree. Community sources document usage. Research and clinical references provide context. Favorites are stored on the current browser/device. The glossary works offline once its first online visit finishes caching. External source pages require internet access.
+
+## Finding and adding slang
+
+Search by spelling or phrase. For example, “yad stopping” and “yadstop” both open **Yad stop**. Choose **Slang** to narrow the results. A creator’s name in an entry identifies a usage example, without implying they invented the phrase.
+
+For new entries, check [Looksmax.org discussions](https://looksmax.org/threads/master-x-hexumlite-clips-megathread.2047777/), the [Incel Wiki](https://incels.wiki/w/Mogging) and the [LOOKSMAX Wiki dictionary](https://lookmaxxin.com/wiki/glossary) for leads. Confirm the intended sense from the actual post, a second glossary or a dated report. Add the direct source to the entry. For letter-indexed references, use Find on Page for the headword. Add spelling variants to `aliases` and use `Slang` for the category.
 
 ## Edit or expand the glossary
 
